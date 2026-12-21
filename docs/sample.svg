@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="256" viewBox="0 0 880 256" role="img" aria-labelledby="title desc">
+  <title id="title">Два способа обработки motor_sample.csv</title>
+  <desc id="desc">Из 14 строк команда prepare сохраняет 9 уникальных наблюдений. Команда rules учитывает повторы и выводит 4 правила с поддержкой от двух наблюдений.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#102738"/><stop offset="1" stop-color="#0D1729"/></linearGradient>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="11" cy="11" r="1" fill="#294157"/></pattern>
+  </defs>
+  <rect width="880" height="256" rx="18" fill="url(#bg)"/>
+  <rect width="880" height="256" rx="18" fill="url(#grid)" opacity=".67"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="36" y="49" font-size="18" font-family="Consolas, monospace" fill="#BDCFDC">motor_sample.csv</text>
+    <text x="34" y="135" font-size="72" font-weight="bold" fill="#F5F9FF">14</text>
+    <text x="36" y="170" font-size="22" fill="#F5F9FF">наблюдений</text>
+    <g fill="#7B9DB9">
+      <path d="M36 197h10v22H36z M51 197h10v22H51z M66 197h10v22H66z M81 197h10v22H81z M96 197h10v22H96z M111 197h10v22H111z M126 197h10v22H126z M141 197h10v22H141z M156 197h10v22H156z M171 197h10v22H171z M186 197h10v22H186z M201 197h10v22H201z M216 197h10v22H216z M231 197h10v22H231z"/>
+    </g>
+    <g fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M215 128h32c28 0 16-58 45-58h179m-11-8 12 8-12 8" stroke="#79C2FF"/>
+      <path d="M215 128h32c28 0 16 58 45 58h179m-11-8 12 8-12 8" stroke="#54E5BD"/>
+    </g>
+    <g font-family="Consolas, monospace" font-size="22" font-weight="bold">
+      <text x="315" y="55" fill="#96D0FF">prepare</text>
+      <text x="315" y="171" fill="#76EFCD">rules</text>
+    </g>
+    <rect x="498" y="22" width="356" height="96" rx="11" fill="#172F4A" stroke="#315675"/>
+    <rect x="498" y="138" width="356" height="96" rx="11" fill="#0F3337" stroke="#215852"/>
+    <g font-size="56" font-weight="bold" text-anchor="middle">
+      <text x="543" y="90" fill="#96D0FF">9</text><text x="543" y="206" fill="#76EFCD">4</text>
+    </g>
+    <g font-size="21" font-weight="bold" fill="#F5F9FF">
+      <text x="585" y="64">уникальных записей</text><text x="585" y="180">правила</text>
+    </g>
+    <g font-size="18" fill="#C5D8E9"><text x="585" y="92">5 повторов удалено</text><text x="585" y="208">от 2 подтверждений</text></g>
+  </g>
+</svg>
